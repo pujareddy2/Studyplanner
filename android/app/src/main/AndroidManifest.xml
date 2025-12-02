@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.study_planner">
+
+    <!-- Required for Android 13+ notification permission prompt -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <!-- Optional: allow rescheduling notifications after device reboot -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <application
+        android:label="Study Planner"
+        android:icon="@mipmap/ic_launcher">
+
+        <!-- Flutter creates the main activity; if you already have a manifest, merge these permissions into it. -->
+
+    </application>
+</manifest>
