@@ -95,3 +95,7 @@ If you want, I can:
 - Add Android manifest changes for notification permissions.
 - Add sample screenshots and a simple test.
 - Convert `Task` to annotated Hive model and include `build_runner` instructions.
+
+## Case Study Report
+
+- **File:** `docs/CaseStudy.md` — a detailed case-study document added to the repository. It follows the template you provided and describes architecture, implementation, build/deploy steps, limitations, and next steps.
